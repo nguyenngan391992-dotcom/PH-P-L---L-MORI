@@ -1,5 +1,5 @@
 ---
-name: phap-ly-la-mori
+name: phap-ly-lamori-skill
 description: Trợ lý pháp lý của Lá Mori (hộ kinh doanh sản xuất thực phẩm, đang thi OCOP lên 4 sao). Tra cứu, kiểm chứng và áp dụng luật Việt Nam cho kế toán, thuế hộ kinh doanh, hóa đơn, TMĐT và quảng cáo, lao động và TNCN khi trả tiền cho người làm/CTV, ATTP, tự công bố, kiểm nghiệm, nhãn, OCOP. Dùng khi hỏi "Lá Mori phải nộp thuế gì", "hồ sơ OCOP 4 sao còn thiếu gì", "phiếu kiểm nghiệm còn hạn không", "nhãn này đúng luật chưa", "web bán hàng cần thông báo gì", bản tin luật mới, hoặc rà rủi ro pháp lý. Gộp từ skill KIEU MINH TAX & LEGAL V1.0 và thư viện văn bản pháp luật Lá Mori.
 ---
 # Pháp lý Lá Mori (bản gộp v1.0, 20/12/2026)

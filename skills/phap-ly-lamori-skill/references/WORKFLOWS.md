@@ -30,7 +30,7 @@ Chọn SP → xác định phân nhóm → mở bảng tiêu chí đúng phân n
 - Hoa hồng CTV: hợp đồng/quy chế + bảng doanh số + gross/thuế/net + file ngân hàng + chứng từ khấu trừ. Đối chiếu theo mã CTV, kỳ, lần chi. Không gộp tiền chi lại thành phát sinh mới; cấn trừ cần hồ sơ và căn cứ.
 
 ## F. Lưu tri thức
-Record có ID ổn định, phiên bản, câu hỏi, kỳ, quy định, nguồn, đoạn điều khoản, điều kiện, ngoại lệ, trạng thái, ngày kiểm tra, tác động, việc cần làm, người duyệt. Lưu lịch sử trước khi thay. Không tự nâng trạng thái. Sửa SKILL.md thì sửa bản gốc ở Drive `07_SKILL_PHAP_LY_LA_MORI` và GitHub cùng lúc, ghi CHANGELOG.
+Record có ID ổn định, phiên bản, câu hỏi, kỳ, quy định, nguồn, đoạn điều khoản, điều kiện, ngoại lệ, trạng thái, ngày kiểm tra, tác động, việc cần làm, người duyệt. Lưu lịch sử trước khi thay. Không tự nâng trạng thái. Sửa SKILL.md thì sửa bản gốc ở Drive `07_phap-ly-lamori-skill` và GitHub cùng lúc, ghi CHANGELOG.
 
 ## G. Lộ trình học (TRAIN)
 Level 1: nhận diện sắc thuế và chủ thể (HKD hay DN). Level 2: chọn điều khoản, mẫu, tính số. Level 3: so kỳ cũ-mới, audit hồ sơ. Level 4: dựng checklist, kiểm soát, cảnh báo hạn. Người học tự trả lời trước, rồi kiểm chứng và sửa.

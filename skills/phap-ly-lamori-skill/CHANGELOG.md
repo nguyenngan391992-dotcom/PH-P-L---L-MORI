@@ -1,7 +1,10 @@
 # Nhật ký cập nhật skill pháp lý Lá Mori
 
+## v1.0.1 — 20/12/2026 (đổi tên)
+Đổi tên theo tên dự án "phap-ly-lamori" cho dễ tìm: skill `phap-ly-la-mori` → `phap-ly-lamori-skill`; Drive `07_SKILL_PHAP_LY_LA_MORI` → `07_phap-ly-lamori-skill`. Bỏ bản Kiều Minh gốc (Drive 06_, repo skills/kieu-minh-legal/) vì skill này đã thay thế. Nội dung không đổi.
+
 ## v1.0 — 20/12/2026 (gộp lần đầu)
-Nguồn gộp: skill KIEU MINH TAX & LEGAL V1.0 (19/12/2026, giữ nguyên bản gốc ở Drive `06_SKILL_KIEU_MINH...` và PR #2), thư viện `05_THU_VIEN_VAN_BAN_PHAP_LUAT` + bảng danh mục 43 dòng (18/12/2026), Sổ hồ sơ pháp lý, memory dự án, Second Brain.
+Nguồn gộp: skill KIEU MINH TAX & LEGAL V1.0 (19/12/2026; bản gốc đã bỏ ngày 20/12/2026 theo yêu cầu chị Ngân, còn trong lịch sử git, commit 3ccc9ca), thư viện `05_THU_VIEN_VAN_BAN_PHAP_LUAT` + bảng danh mục 43 dòng (18/12/2026), Sổ hồ sơ pháp lý, memory dự án, Second Brain.
 
 ### Giữ từ Kiều Minh
 Quy trình 7 bước, 7 chế độ, 6 trạng thái bằng chứng, đầu ra chuẩn, cổng chất lượng, quy trình audit hóa đơn-kho-hoa hồng, các bài học. Record doanh nghiệp (TNDN, góp vốn, túi nilon...) giữ ở mục G, trạng thái cũ.

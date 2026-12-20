@@ -29,12 +29,11 @@ Công ty TNHH Sống Có Hiếu và Siêu thị Vietwise là **chủ thể khác
 ## 3. Nơi lưu
 | Gì | Ở đâu |
 |---|---|
-| Thư mục gốc pháp lý | Drive "LÁ MORI - PHÁP LÝ" id `1rN6g2_CyyLH_Y9sC3KV1gT-iVACmPOD4` (00_HOP_THU_DEN, 01_CO_SO, 02_SAN_PHAM, 03_GUI_DOI_TAC, 04_LUU_TRU, 05_THU_VIEN..., 06_SKILL..., 07_SKILL_PHAP_LY_LA_MORI) |
+| Thư mục gốc pháp lý | Drive "LÁ MORI - PHÁP LÝ" id `1rN6g2_CyyLH_Y9sC3KV1gT-iVACmPOD4` (00_HOP_THU_DEN, 01_CO_SO, 02_SAN_PHAM, 03_GUI_DOI_TAC, 04_LUU_TRU, 05_THU_VIEN..., 07_phap-ly-lamori-skill) |
 | Sổ hồ sơ pháp lý (giấy tờ, hạn, đèn) | Sheet id `1wd7OW3YBSZ-loM346kRhHyKgnke1J_rdGnOxEa7k5Rg` (locale en_GB, đừng đổi sang vi_VN) |
 | Thư viện văn bản | Drive `05_THU_VIEN_VAN_BAN_PHAP_LUAT` id `1jDAkQ3Am-nd2WotJtzKRfvwKRcdZxiz8`; danh mục Sheet id `1vT24Hxzq5MjU53D9fbOCCC9ScPDqwKnvcrlkP7QXyBI` |
 | Bản công bố có dấu | Drive folder id `1S8RhfzYtT_VvCTr7yGqjY3Gx7EDFLNUd` |
 | Bảng theo dõi SP cũ (15 SP) | Sheet id `1WKfHO9vv7pwjgLlVPKnyk3Z_lZsHGyOF2mAWpCrH7tU` |
-| Skill Kiều Minh bản gốc | Drive `06_SKILL_KIEU_MINH_THUE_PHAP_LY` id `1dmqLaqV3b3H_F50B9PgV63yXZmE1JKLg`; GitHub PR #2 |
 
 ## 4. Việc đang mở (20/12/2026)
 - Thi OCOP nâng hạng lên 4 sao năm 2026-2027; đoàn kiểm tra nhà xưởng đã đến 19/12/2026.
