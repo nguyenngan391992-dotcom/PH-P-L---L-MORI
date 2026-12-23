@@ -1,6 +1,6 @@
 # Quy trình làm việc
 
-- Tạo: 20/12/2026 (gộp WORKFLOWS Kiều Minh và lịch thư viện Lá Mori). Cập nhật lần cuối: 20/12/2026.
+- Tạo: 20/12/2026 (gộp WORKFLOWS Kiều Minh và lịch thư viện Lá Mori). Cập nhật lần cuối: 23/12/2026.
 
 ## A. Kiểm chứng một câu hỏi pháp luật
 Xác định chủ thể (mặc định HKD Lá Mori) → lập mốc thời gian → tìm record trong KNOWLEDGE_BASE → mở toàn văn (thư viện Drive trước, nguồn chính thức sau) → tìm điều/khoản/điểm và điều hiệu lực → tìm sửa đổi, bãi bỏ, tạm ngưng, chuyển tiếp → so phạm vi với dữ kiện → ghi bằng chứng → kết luận → QUALITY_GATE.
@@ -34,3 +34,6 @@ Record có ID ổn định, phiên bản, câu hỏi, kỳ, quy định, nguồn
 
 ## G. Lộ trình học (TRAIN)
 Level 1: nhận diện sắc thuế và chủ thể (HKD hay DN). Level 2: chọn điều khoản, mẫu, tính số. Level 3: so kỳ cũ-mới, audit hồ sơ. Level 4: dựng checklist, kiểm soát, cảnh báo hạn. Người học tự trả lời trước, rồi kiểm chứng và sửa.
+
+## H. Cảnh báo thuế và nhắc đến khi xong
+Sheet cảnh báo id `1PE-vqc1LYdTAl4TYlbOs3F4Hb41w64IjgDGnHs-MibE`. Văn bản mới có việc phải làm: thêm một dòng vào tab So sánh quy định và một dòng mã TH tiếp theo vào tab Cảnh báo (chép công thức cột B và F từ dòng trên). Mỗi sáng gửi mail nhắc mọi dòng có trạng thái khác "Đã xong" và "Không áp dụng". Chỉ đổi sang "Đã xong" khi chị Ngân hoặc kế toán xác nhận; ghi ngày và người xác nhận. Người nhận lấy từ tab Cài đặt, luôn cc chị Ngân. Không tự nộp tờ khai hay nộp thuế thay.

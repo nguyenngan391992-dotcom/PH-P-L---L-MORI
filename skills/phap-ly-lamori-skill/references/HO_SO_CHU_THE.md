@@ -1,6 +1,6 @@
 # Hồ sơ chủ thể: Lá Mori
 
-- Tạo: 20/12/2026. Cập nhật lần cuối: 20/12/2026.
+- Tạo: 20/12/2026. Cập nhật lần cuối: 23/12/2026.
 - Nguồn: Second Brain (`ho-so/nghe.md`), memory dự án pháp lý Lá Mori, Sổ hồ sơ pháp lý. Mục nào là lời kể của chị Ngân thì ghi USER_REPORTED.
 - Không ghi dữ liệu cá nhân ở đây (CCCD, số tài khoản, thông tin gia đình, lương từng người).
 
@@ -15,6 +15,8 @@
 | Phương pháp TNCN (nếu trên 01 tỷ) | Chưa xác định | Thiếu dữ kiện |
 | Đã gửi Thông báo số tài khoản 01/BK-STK (hạn 31/07/2026) | Chưa xác định | Thiếu dữ kiện |
 | Website đã được xác nhận thông báo với Bộ Công Thương | Chưa xác định | Thiếu dữ kiện |
+
+**Công ty Cổ phần Thương mại và Dịch vụ La Mori** (thấy qua thư cơ quan thuế 23/12/2026) là **chủ thể riêng**, không phải hộ kinh doanh; nghĩa vụ thuế của công ty theo mục G của KNOWLEDGE_BASE. Cả hai do Thuế cơ sở 22 thành phố Hà Nội quản lý. Việc và hạn của từng chủ thể nằm ở Sheet cảnh báo (mục 3), không ghi số thuế ở đây.
 
 Công ty TNHH Sống Có Hiếu và Siêu thị Vietwise là **chủ thể khác** (đối tác mua hàng). Đừng lẫn nghĩa vụ của doanh nghiệp vào hộ kinh doanh.
 
@@ -32,6 +34,7 @@ Công ty TNHH Sống Có Hiếu và Siêu thị Vietwise là **chủ thể khác
 | Thư mục gốc pháp lý | Drive "LÁ MORI - PHÁP LÝ" id `1rN6g2_CyyLH_Y9sC3KV1gT-iVACmPOD4` (00_HOP_THU_DEN, 01_CO_SO, 02_SAN_PHAM, 03_GUI_DOI_TAC, 04_LUU_TRU, 05_THU_VIEN..., 07_phap-ly-lamori-skill) |
 | Sổ hồ sơ pháp lý (giấy tờ, hạn, đèn) | Sheet id `1wd7OW3YBSZ-loM346kRhHyKgnke1J_rdGnOxEa7k5Rg` (locale en_GB, đừng đổi sang vi_VN) |
 | Thư viện văn bản | Drive `05_THU_VIEN_VAN_BAN_PHAP_LUAT` id `1jDAkQ3Am-nd2WotJtzKRfvwKRcdZxiz8`; danh mục Sheet id `1vT24Hxzq5MjU53D9fbOCCC9ScPDqwKnvcrlkP7QXyBI` |
+| Cảnh báo thuế và bảng so sánh luật cũ, mới | Sheet id `1PE-vqc1LYdTAl4TYlbOs3F4Hb41w64IjgDGnHs-MibE` (tab Cảnh báo, So sánh quy định, Cài đặt; locale en_GB) |
 | Bản công bố có dấu | Drive folder id `1S8RhfzYtT_VvCTr7yGqjY3Gx7EDFLNUd` |
 | Bảng theo dõi SP cũ (15 SP) | Sheet id `1WKfHO9vv7pwjgLlVPKnyk3Z_lZsHGyOF2mAWpCrH7tU` |
 
@@ -39,4 +42,5 @@ Công ty TNHH Sống Có Hiếu và Siêu thị Vietwise là **chủ thể khác
 - Thi OCOP nâng hạng lên 4 sao năm 2026-2027; đoàn kiểm tra nhà xưởng đã đến 19/12/2026.
 - Rà tem nhãn theo NĐ 37/2026 trước **23/01/2028** (nhãn in trước 23/01/2026 dùng tối đa 2 năm); tem phải khớp bản công bố (đã thấy lỗi tem SP07).
 - Cột "ngày ký công bố" trong bảng SP cũ còn trống; ~20 SP 2025 chưa rõ còn bán (danh sách thiếu giấy 02/12/2026).
-- Giảm 20% tỷ lệ GTGT (NQ 204/2025) hết 31/12/2026: chỉ ảnh hưởng nếu doanh thu năm trên 01 tỷ.
+- Giảm 20% tỷ lệ GTGT (NQ 204/2025) hết 31/12/2026: chỉ ảnh hưởng nếu doanh thu năm trên 01 tỷ. Phải bỏ ghi chú giảm trên hóa đơn từ 01/01/2027.
+- Việc thuế có hạn: theo dõi ở Sheet cảnh báo, nhắc mỗi sáng đến khi xác nhận xong.
