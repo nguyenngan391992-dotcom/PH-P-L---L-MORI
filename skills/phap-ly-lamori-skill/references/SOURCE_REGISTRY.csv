@@ -33,7 +33,7 @@ B16,20/2026/NĐ-CP,Hướng dẫn NQ 198 (miễn TNDN DNNVV; phần mềm kế t
 B17,113/VBHN-VPQH + 19/VBHN-BTC + 20/2026/TT-BTC,TNDN hợp nhất,G,2026,,Còn hiệu lực,VERIFIED_METADATA,https://drive.google.com/file/d/1j6jc-Q4tx_agZMSqKCaEqO-Gj4hLA3Uu/view,2026-12-18,Chỉ khi lên công ty
 B18,168/2025/NĐ-CP,Đăng ký doanh nghiệp (có HKD),C,30/06/2025,01/07/2025,Còn hiệu lực; sửa bởi NĐ 296/2026,VERIFIED_METADATA,https://drive.google.com/file/d/1gj1zvmMkk4A_uk2zOxBxWzpEnJB0ctrz/view,2026-12-18,
 B19,296/2026/NĐ-CP,Sửa NĐ 168/2025 (đăng ký HKD cấp xã; online),C,23/07/2026,23/07/2026,Còn hiệu lực (MỚI LƯU 20/12),VERIFIED_RULE,van-ban-moi/nd-296-2026-cp.md; https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-296-2026-nd-cp-470177.htm,2026-12-20,Đọc Điều 5; 16; 18; 22
-B20,204/2025/QH15 + 174/2025/NĐ-CP,Giảm thuế GTGT (HKD giảm 20% tỷ lệ),A,17/06/2025; 30/06/2025,01/07/2025 đến 31/12/2026,Còn hiệu lực đến 31/12/2026; chưa thấy gia hạn,PARTIAL,CHƯA LƯU,2026-12-20,Theo bài Cổng Chính phủ; kiểm gia hạn sau 01/01/2027
+B20,204/2025/QH15 + 174/2025/NĐ-CP,Giảm thuế GTGT (HKD giảm 20% tỷ lệ),A,17/06/2025; 30/06/2025,01/07/2025 đến 31/12/2026,Hết hiệu lực sau 31/12/2026; chưa thấy gia hạn,PARTIAL,CHƯA LƯU,2026-12-23,Theo bài Cổng Chính phủ; kiểm lại ngày 31/12/2026
 C01,113/VBHN-VPQH (2025),Luật Thương mại hợp nhất,C,2025,01/01/2026,Bản hợp nhất,VERIFIED_METADATA,https://drive.google.com/file/d/1-mArkm_k4Yk4UVMQMkAw3xgcIoTx_Yt_/view,2026-12-18,Khuyến mại; đại lý
 C02,122/2025/QH15,Luật Thương mại điện tử,C,10/12/2025,01/07/2026,Còn hiệu lực,VERIFIED_RULE,https://drive.google.com/file/d/1JdRAG5lDqRupz26OMij8YqaDziigEwy9/view,2026-12-20,Đọc Điều 16; 21; 23; 41
 C03,248/2026/NĐ-CP,NĐ hướng dẫn Luật TMĐT,C,30/06/2026,01/07/2026,Còn hiệu lực,VERIFIED_RULE,https://drive.google.com/file/d/1Z7QGDfQcaqa4FYLfVcUHlzd2DDWUzdD4/view,2026-12-20,Đọc Điều 23
@@ -48,8 +48,13 @@ D04,18/VBHN-VPQH (2026),Bộ luật Lao động hợp nhất,D,12/02/2026,01/07/
 D05,91/2015/QH13,Bộ luật Dân sự,C,24/11/2015,01/01/2017,Còn hiệu lực,VERIFIED_METADATA,https://drive.google.com/file/d/1onf_E9TK02C3BI56FFDuXESk5ewMAXUC/view,2026-12-18,
 K01,67/2025/QH15,Luật Thuế TNDN,G,14/06/2025,01/10/2025,Còn hiệu lực,VERIFIED_METADATA,https://vanban.chinhphu.vn/?docid=214607&pageid=27160&typegroupid=3,2026-12-19,Từ Kiều Minh SRC-001
 K02,320/2025/NĐ-CP,NĐ thuế TNDN,G,15/12/2025,15/12/2025,Còn hiệu lực; sửa bởi NĐ 141 và 441/2026,VERIFIED_METADATA,https://vanban.chinhphu.vn/?classid=1&docid=216219&orggroupid=2&pageid=27160,2026-12-19,Từ Kiều Minh SRC-002
-K03,441/2026/NĐ-CP,Sửa đổi TNDN,G,14/12/2026,14/12/2026,Mới,VERIFIED_METADATA,https://vanban.chinhphu.vn/?classid=0&docid=220682&pageid=27160&typegroupid=4,2026-12-19,Từ Kiều Minh SRC-006; chỉ cho doanh nghiệp
+K03,441/2026/NĐ-CP,Sửa đổi TNDN,G,14/12/2026,14/12/2026,Còn hiệu lực; chưa đọc nội dung,VERIFIED_METADATA,https://vanban.chinhphu.vn/?classid=0&docid=220682&pageid=27160&typegroupid=4,2026-12-19,Từ Kiều Minh SRC-006; chỉ cho doanh nghiệp
 K04,105/2026/NĐ-CP,Công đoàn,D,31/03/2026,16/05/2026,Còn hiệu lực,VERIFIED_METADATA,https://vanban.chinhphu.vn/?docid=217500&pageid=27160,2026-12-19,Từ Kiều Minh SRC-008
 K05,252/2026/NĐ-CP,Quản lý thuế,A,30/06/2026,01/07/2026,Còn hiệu lực,VERIFIED_METADATA,https://vanban.chinhphu.vn/?classid=1&docid=218690&pageid=27160,2026-12-19,Từ Kiều Minh SRC-010
 K06,28/2026/QH16,Luật Phát triển DNNVV,G,20/11/2026,01/07/2027,Chưa có hiệu lực,VERIFIED_METADATA,https://xaydungchinhsach.chinhphu.vn/toan-van-luat-phat-trien-doanh-nghiep-nho-va-vua-so-28-2026-qh16-119261216162250569.htm,2026-12-19,Từ Kiều Minh SRC-011; không áp ngược
+N01,33/2026/QH16,Luật sửa Luật Thuế TNDN; TNCN; thuế đất phi nông nghiệp,A;G,20/11/2026,01/01/2027,Đã ban hành; áp dụng kỳ 2027,PARTIAL,CHƯA LƯU (chưa tìm được bản gốc),2026-12-23,Đọc bài Cổng Chính phủ và TVPL: mốc chọn tính theo % lên 10 tỷ
+N02,43/2026/QH16,NQ giảm 30% thuế TNCN; TNDN,A;G,24/08/2026,24/08/2026 (kỳ 2026; 2027),Còn hiệu lực,VERIFIED_RULE,https://vanban.chinhphu.vn/?pageid=27160&docid=219330,2026-12-23,Đọc bản ký số
+N03,398/2026/NĐ-CP,NĐ chi tiết NQ 43,A;G,29/10/2026,29/10/2026 (kỳ 2026; 2027),Còn hiệu lực,VERIFIED_RULE,https://vanban.chinhphu.vn/?pageid=27160&docid=220138,2026-12-23,Đọc bản ký số; Mẫu 01; 02; 03
+N04,399/2026/NĐ-CP,Lương tối thiểu vùng,D,02/11/2026,01/01/2027,Đã ban hành; thay NĐ 293/2025,VERIFIED_RULE,https://vanban.chinhphu.vn/?pageid=27160&docid=220166,2026-12-23,Kiều Phú thuộc Vùng I
+N05,291/2026/NĐ-CP,NĐ sửa NĐ 125/2020 xử phạt thuế; hóa đơn,A,21/07/2026,21/07/2026,Còn hiệu lực,VERIFIED_RULE,congbao.chinhphu.vn (Công báo số 455 ngày 01/08/2026),2026-12-23,Hầu như không ảnh hưởng HKD
 DISC-01,TVPL (nhiều bài),Nguồn phát hiện,,,,,REVIEW_REQUIRED,https://thuvienphapluat.vn,,Không thay văn bản gốc (Kiều Minh DISC-001 đến 004)

@@ -1,5 +1,14 @@
 # Nhật ký cập nhật skill pháp lý Lá Mori
 
+## v1.1.0 — 23/12/2026 (rà thuế theo Cổng Chính phủ và Thư viện Pháp luật)
+- Sửa THUE-HKD-03: từ kỳ 2027 mốc được chọn tính TNCN theo % doanh thu là 10 tỷ (trước ghi 3 tỷ cho mọi kỳ), theo Luật 33/2026/QH16.
+- Sửa THUE-HKD-10: giảm GTGT chấm dứt sau 31/12/2026, từ 01/01/2027 về 3% và 1%; chưa thấy gia hạn.
+- Thêm THUE-HKD-12 và DN-05 (giảm 30% TNCN, TNDN kỳ 2026, 2027), THUE-HKD-13 (NĐ 291/2026), LD-02 (lương tối thiểu Vùng I từ 01/01/2027).
+- Sửa DN-01: khoản 4, 5 Điều 10 NQ 198/2025 bị bãi bỏ từ 01/01/2027.
+- Thêm chủ thể Công ty CP Thương mại và Dịch vụ La Mori, tách khỏi hộ kinh doanh.
+- Thêm Sheet cảnh báo và lịch nhắc mỗi sáng (WORKFLOWS mục H).
+- Chưa kiểm: bản gốc Luật 33/2026, NĐ 441/2026, NĐ 436/2026, NĐ 320/2026; dự thảo nghị định hướng dẫn Luật 33 chưa ban hành.
+
 ## v1.0.1 — 20/12/2026 (đổi tên)
 Đổi tên theo tên dự án "phap-ly-lamori" cho dễ tìm: skill `phap-ly-la-mori` → `phap-ly-lamori-skill`; Drive `07_SKILL_PHAP_LY_LA_MORI` → `07_phap-ly-lamori-skill`. Bỏ bản Kiều Minh gốc (Drive 06_, repo skills/kieu-minh-legal/) vì skill này đã thay thế. Nội dung không đổi.
 
