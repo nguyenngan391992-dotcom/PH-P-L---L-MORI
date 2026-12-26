@@ -1,6 +1,6 @@
 # Hồ sơ chủ thể: Lá Mori
 
-- Tạo: 20/12/2026. Cập nhật lần cuối: 23/12/2026.
+- Tạo: 20/12/2026. Cập nhật lần cuối: 26/12/2026.
 - Nguồn: Second Brain (`ho-so/nghe.md`), memory dự án pháp lý Lá Mori, Sổ hồ sơ pháp lý. Mục nào là lời kể của chị Ngân thì ghi USER_REPORTED.
 - Không ghi dữ liệu cá nhân ở đây (CCCD, số tài khoản, thông tin gia đình, lương từng người).
 
@@ -17,6 +17,8 @@
 | Website đã được xác nhận thông báo với Bộ Công Thương | Chưa xác định | Thiếu dữ kiện |
 
 **Công ty Cổ phần Thương mại và Dịch vụ La Mori** (thấy qua thư cơ quan thuế 23/12/2026) là **chủ thể riêng**, không phải hộ kinh doanh; nghĩa vụ thuế của công ty theo mục G của KNOWLEDGE_BASE. Cả hai do Thuế cơ sở 22 thành phố Hà Nội quản lý. Việc và hạn của từng chủ thể nằm ở Sheet cảnh báo (mục 3), không ghi số thuế ở đây.
+
+**HTX Nông sản và Dược liệu Kiều Phú** (mã số 0110831688, đăng ký lần đầu 09/09/2024, thay đổi lần 2 ngày 01/09/2026) là **pháp nhân riêng**. Chị Ngân là Giám đốc và thành viên (USER_REPORTED); người đại diện theo pháp luật trên giấy là **Chủ tịch HĐQT, một người khác**. Trụ sở xóm 2, thôn Văn Khê, khác địa chỉ xưởng Lá Mori (xóm 1). Vốn điều lệ 1 tỷ đồng; 46 ngành, ngành chính 0128, có 1030, 1061, 1079. Chưa có: Điều lệ, số thành viên chính thức, tỷ lệ vốn góp, báo cáo tài chính; mã ngành cho bánh và trà cần đối chiếu bản giấy. Đừng lẫn với HTX Nông nghiệp Liệp Tuyết (0106900177). Khuyến nghị 26/12/2026: HKD giữ vai chủ thể sản xuất, công bố, OCOP; HTX làm vùng nguyên liệu và liên kết. Phân tích: https://claude.ai/artifact/3rVW3WpY2vG6N8RC6ZzAFJ
 
 Công ty TNHH Sống Có Hiếu và Siêu thị Vietwise là **chủ thể khác** (đối tác mua hàng). Đừng lẫn nghĩa vụ của doanh nghiệp vào hộ kinh doanh.
 

@@ -1,5 +1,10 @@
 # Nhật ký cập nhật skill pháp lý Lá Mori
 
+## v1.2.0 — 26/12/2026 (thêm hợp tác xã)
+- Thêm KNOWLEDGE_BASE mục H (HTX-01 đến HTX-11): Luật HTX 17/2023, NĐ 295/2026, NĐ 113/2024, NĐ 440/2026, NĐ 255/2026, QĐ 26/2026 Điều 8.
+- Thêm chủ thể HTX Nông sản và Dược liệu Kiều Phú vào HO_SO_CHU_THE, tách khỏi hộ kinh doanh.
+- Chưa kiểm: toàn văn NĐ 440/2026; NĐ 255 có áp cho giao dịch HTX với HKD không; sang tên hồ sơ công bố.
+
 ## v1.1.0 — 23/12/2026 (rà thuế theo Cổng Chính phủ và Thư viện Pháp luật)
 - Sửa THUE-HKD-03: từ kỳ 2027 mốc được chọn tính TNCN theo % doanh thu là 10 tỷ (trước ghi 3 tỷ cho mọi kỳ), theo Luật 33/2026/QH16.
 - Sửa THUE-HKD-10: giảm GTGT chấm dứt sau 31/12/2026, từ 01/01/2027 về 3% và 1%; chưa thấy gia hạn.
