@@ -80,6 +80,21 @@ Chi tiết ở `OCOP_4_SAO.md`. Record chính: OCOP-01 đến OCOP-05, VERIFIED_
 | DN-04 | Góp vốn, chi phí hoa hồng, chi qua tài khoản cá nhân, thuế suất bao bì, túi nilon (Kiều Minh DN-001, TNDN-003, GTGT-001, GTGT-002, MT-001). | Theo từng văn bản | REVIEW_REQUIRED |
 | DN-05 | Giảm **30% thuế TNDN** phải nộp kỳ 2026 và 2027 cho DN có doanh thu năm không quá 10 tỷ; tự xác định khi tạm nộp quý; tính sau khi đã trừ ưu đãi khác. Vượt 10 tỷ thì nộp đủ, xử lý chậm nộp theo NĐ 252/2026 Điều 24 khoản 3. | NQ 43/2026/QH16 Điều 1 khoản 2; NĐ 398/2026/NĐ-CP Điều 3 | VERIFIED_RULE |
 
+## H. Hợp tác xã (HTX Nông sản và Dược liệu Kiều Phú, hoặc khi Lá Mori cân nhắc đứng qua HTX)
+| ID | Quy định | Căn cứ | Trạng thái |
+|---|---|---|---|
+| HTX-01 | HTX có tư cách pháp nhân, từ 05 thành viên chính thức; được kinh doanh ngành không cấm, theo dõi riêng giao dịch nội bộ và bên ngoài. | Luật HTX 17/2023 Điều 4 khoản 7, Điều 9 | VERIFIED_RULE |
+| HTX-02 | Mỗi thành viên 01 phiếu, không theo vốn góp. ĐHTV thông qua phương án kinh doanh, liên kết, góp vốn; HĐQT bổ nhiệm, cách chức Giám đốc. | Điều 61 khoản 4, Điều 64, Điều 66 khoản 8 | VERIFIED_RULE |
+| HTX-03 | Một thành viên góp tối đa **30%** vốn điều lệ, góp đủ trong 06 tháng. Được góp bằng quyền SHTT; cũng được cho HTX dùng tài sản qua hợp đồng mà **không** góp vốn, không chuyển sở hữu. | Điều 73, 74 | VERIFIED_RULE |
+| HTX-04 | Trích quỹ chung không chia ít nhất **5%** thu nhập từ giao dịch bên ngoài. | Điều 84 khoản 2 | VERIFIED_RULE |
+| HTX-05 | Địa điểm kinh doanh ngoài trụ sở phải đăng ký, xử lý 03 ngày làm việc. Đổi người đại diện, đổi ngành cần nghị quyết ĐHTV. | NĐ 295/2026 Điều 35, 38, 41 | VERIFIED_RULE |
+| HTX-06 | Một người không được đại diện HTX để giao dịch với chính mình: hợp đồng HTX với HKD Lá Mori do Chủ tịch HĐQT ký bên HTX, chị Ngân ký bên HKD. | BLDS 2015 Điều 141 khoản 3 | VERIFIED_RULE |
+| HTX-07 | Thu nhập HTX từ trồng trọt và chế biến nông sản được miễn thuế TNDN nếu nguyên liệu nông sản từ 30% giá thành, hạch toán riêng và đủ các điều kiện khác. HTX làm kế toán, HĐĐT riêng; GTGT khấu trừ khi doanh thu từ 01 tỷ. | VBHN 113/2026 Điều 4; NĐ 320/2025; VBHN 114/2026 Điều 12 | VERIFIED_RULE (áp cho từng SP: kế toán tính) |
+| HTX-08 | HTX nộp TNDN có giao dịch với bên liên kết phải theo giá thị trường. Đối tác là HKD do cùng một người điều hành có thuộc diện này không: Điều 5 nói "doanh nghiệp", chưa rõ. | Luật 108/2025 Điều 4 khoản 17; NĐ 255/2026 Điều 2, 5 | PARTIAL |
+| HTX-09 | HTX được làm chủ thể OCOP nhưng nộp hồ sơ mới. QĐ 26/2026 không có thủ tục sang tên GCN; **chủ thể không còn sản xuất sản phẩm OCOP thì GCN bị thu hồi**, thời gian 15 ngày. Đừng dừng SP ở HKD trước khi hỏi văn phòng OCOP. | QĐ 26/2026 Điều 5, 6, 7, Điều 8 khoản 1 điểm đ, khoản 4 | VERIFIED_RULE |
+| HTX-10 | Không thấy cơ chế chuyển HKD thành HTX (Điều 108 chỉ nói tổ hợp tác), nên công bố, HACCP, tem phải làm lại đứng tên HTX. | Luật HTX Điều 108; NĐ 15/2018 Điều 4, 5, 11, 12 | PARTIAL (suy luận, hỏi cơ quan nhận hồ sơ) |
+| HTX-11 | NĐ 440/2026 (13/12/2026) thay NĐ 113/2024 từ **01/02/2027**. | NĐ 440/2026 | PARTIAL (mới đọc tóm tắt và vài trang bản gốc) |
+
 ## Bài học giữ lại (từ Kiều Minh, bổ sung cho Lá Mori)
 - Hỏi doanh thu năm so ngưỡng 01 tỷ trước mọi câu hỏi thuế của Lá Mori; đó là công tắc của gần hết nghĩa vụ.
 - Không áp mức giảm trừ 2026 vào quyết toán 2025 chỉ vì nộp hồ sơ năm 2026.
